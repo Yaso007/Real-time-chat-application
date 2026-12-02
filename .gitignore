@@ -1,0 +1,20 @@
+# Runtime data
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Built binary
+/pulse
+/bin/
+
+# Local environment
+.env
+.env.local
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

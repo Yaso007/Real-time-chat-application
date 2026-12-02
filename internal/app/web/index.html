@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#07080d" />
+  <meta name="description" content="Pulse — a beautiful, real-time place for your team to talk." />
+  <title>Pulse — a calmer place to chat</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2322d3ee'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='10' fill='url(%23g)'/%3E%3Cpath d='M9 12.5A4.5 4.5 0 0 1 13.5 8h5A4.5 4.5 0 0 1 23 12.5v3a4.5 4.5 0 0 1-4.5 4.5H15l-4.4 3.2c-.5.4-1.1 0-1.1-.6V12.5Z' fill='%230b0d15'/%3E%3Ccircle cx='13' cy='14' r='1.1' fill='%23fff'/%3E%3Ccircle cx='16.5' cy='14' r='1.1' fill='%23fff'/%3E%3Ccircle cx='20' cy='14' r='1.1' fill='%23fff'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-violet"></span>
+    <span class="orb orb-cyan"></span>
+    <span class="orb orb-pink"></span>
+    <span class="grain"></span>
+  </div>
+
+  <!-- ── Welcome / auth ─────────────────────────────────────────────── -->
+  <section id="auth-screen" class="auth-screen">
+    <div class="auth-showcase">
+      <a class="brand" href="/" aria-label="Pulse home">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4.5 11.6a7.5 7.5 0 0 1 7.5-7.5h.1a7.5 7.5 0 0 1 7.5 7.5v.4a7.5 7.5 0 0 1-7.5 7.5h-2.3L5.6 21.2a.8.8 0 0 1-1.2-.8l.5-3.2a7.5 7.5 0 0 1-.4-2.4v-3.2Z" fill="currentColor"/>
+            <circle cx="9.2" cy="12" r="1.15" fill="#0b0d15"/>
+            <circle cx="12.7" cy="12" r="1.15" fill="#0b0d15"/>
+            <circle cx="16.2" cy="12" r="1.15" fill="#0b0d15"/>
+          </svg>
+        </span>
+        <span class="brand-word">Pulse</span>
+      </a>
+
+      <div class="showcase-copy">
+        <span class="eyebrow"><i class="live-dot"></i> Real-time by default</span>
+        <h1>Where good<br />conversations <span class="gradient-text">flow.</span></h1>
+        <p class="showcase-sub">
+          A focused space for your people. Instant messages, live presence and
+          just enough personality to make it feel like home.
+        </p>
+        <ul class="showcase-points">
+          <li>
+            <span class="point-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m13 2-9 12h7l-1 8 9-12h-7l1-8Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <span><strong>Instant delivery.</strong> Messages arrive the moment you hit send.</span>
+          </li>
+          <li>
+            <span class="point-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 19v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 17.5V19M10 10.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM20 19v-1.5a3.5 3.5 0 0 0-2.6-3.4M15.5 3.6a3.5 3.5 0 0 1 0 6.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <span><strong>People, present.</strong> See who's online and who's typing right now.</span>
+          </li>
+          <li>
+            <span class="point-icon">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3 5 6v5.5c0 4.2 3 7.9 7 9.5 4-1.6 7-5.3 7-9.5V6l-7-3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m9.2 12 1.8 1.8 3.8-3.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <span><strong>Built to last.</strong> Accounts, sessions and history stored safely.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="preview-stack" aria-hidden="true">
+        <article class="preview-card">
+          <header class="preview-head">
+            <span class="preview-channel"><span class="hash">#</span> general</span>
+            <span class="preview-live"><i></i> 4 online</span>
+          </header>
+          <div class="preview-thread">
+            <div class="preview-message">
+              <span class="avatar avatar-sm tone-pink">MC</span>
+              <div>
+                <p class="preview-meta"><strong>Maya Chen</strong><time>10:42</time></p>
+                <p>Okay, this gradient is doing things to me 😮‍💨</p>
+              </div>
+            </div>
+            <div class="preview-message">
+              <span class="avatar avatar-sm tone-cyan">LP</span>
+              <div>
+                <p class="preview-meta"><strong>Leo Park</strong><time>10:43</time></p>
+                <p>Ship it. Right now. I mean it.</p>
+              </div>
+            </div>
+            <div class="preview-message">
+              <span class="avatar avatar-sm tone-violet">NR</span>
+              <div>
+                <p class="preview-meta"><strong>Nina Rao</strong><time>10:43</time></p>
+                <p>Already pushed it to staging ✨</p>
+              </div>
+            </div>
+            <div class="preview-typing">
+              <span class="typing-dots"><i></i><i></i><i></i></span>
+              <span>Maya is typing</span>
+            </div>
+          </div>
+        </article>
+        <div class="preview-float preview-float-a">✨ <strong>12</strong> reactions</div>
+        <div class="preview-float preview-float-b"><span class="float-dot"></span> All caught up</div>
+      </div>
+    </div>
+
+    <div class="auth-panel">
+      <a class="brand auth-mobile-brand" href="/" aria-label="Pulse home">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4.5 11.6a7.5 7.5 0 0 1 7.5-7.5h.1a7.5 7.5 0 0 1 7.5 7.5v.4a7.5 7.5 0 0 1-7.5 7.5h-2.3L5.6 21.2a.8.8 0 0 1-1.2-.8l.5-3.2a7.5 7.5 0 0 1-.4-2.4v-3.2Z" fill="currentColor"/>
+            <circle cx="9.2" cy="12" r="1.15" fill="#0b0d15"/>
+            <circle cx="12.7" cy="12" r="1.15" fill="#0b0d15"/>
+            <circle cx="16.2" cy="12" r="1.15" fill="#0b0d15"/>
+          </svg>
+        </span>
+        <span class="brand-word">Pulse</span>
+      </a>
+
+      <div class="auth-card">
+        <div class="auth-heading">
+          <h2 id="auth-title">Welcome back</h2>
+          <p id="auth-subtitle">Sign in and pick up where you left off.</p>
+        </div>
+
+        <div class="auth-tabs" role="tablist" aria-label="Authentication mode">
+          <button id="tab-login" class="auth-tab is-active" type="button" role="tab" aria-selected="true">Sign in</button>
+          <button id="tab-register" class="auth-tab" type="button" role="tab" aria-selected="false">Create account</button>
+        </div>
+
+        <form id="auth-form" novalidate>
+          <label class="field" id="display-name-field" hidden>
+            <span>Display name</span>
+            <input id="display-name" name="displayName" type="text" autocomplete="name" maxlength="32" placeholder="Ada Lovelace" />
+          </label>
+          <label class="field">
+            <span>Username</span>
+            <input id="username" name="username" type="text" autocomplete="username" maxlength="20" placeholder="ada" required />
+          </label>
+          <label class="field">
+            <span>Password</span>
+            <span class="password-wrap">
+              <input id="password" name="password" type="password" autocomplete="current-password" maxlength="72" placeholder="At least 8 characters" required />
+              <button id="toggle-password" class="icon-button password-toggle" type="button" aria-label="Show password">
+                <svg class="icon-eye" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12Z" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/></svg>
+                <svg class="icon-eye-off" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m4 4 16 16M10.6 6.1A9.7 9.7 0 0 1 12 6c6 0 9.5 6 9.5 6a17 17 0 0 1-2.7 3.3M6.4 7.9A16.7 16.7 0 0 0 2.5 12S6 18 12 18c1.2 0 2.3-.2 3.3-.6M9.9 9.9a3 3 0 0 0 4.2 4.2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </button>
+            </span>
+          </label>
+
+          <p id="auth-error" class="form-error" role="alert" hidden></p>
+
+          <button id="auth-submit" class="primary-button" type="submit">
+            <span id="auth-submit-label">Sign in</span>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+
+        <p class="auth-footnote" id="auth-footnote">New to Pulse? <button id="switch-link" type="button">Create an account</button></p>
+      </div>
+
+      <p class="auth-legal">Made for good conversations · Your data stays on this server.</p>
+    </div>
+  </section>
+
+  <!-- ── Chat app ───────────────────────────────────────────────────── -->
+  <section id="app-screen" class="app-screen" hidden>
+    <div id="drawer-scrim" class="drawer-scrim" hidden></div>
+
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-top">
+        <div class="sidebar-brand-row">
+          <a class="brand brand-small" href="/" aria-label="Pulse home">
+            <span class="logo-mark">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4.5 11.6a7.5 7.5 0 0 1 7.5-7.5h.1a7.5 7.5 0 0 1 7.5 7.5v.4a7.5 7.5 0 0 1-7.5 7.5h-2.3L5.6 21.2a.8.8 0 0 1-1.2-.8l.5-3.2a7.5 7.5 0 0 1-.4-2.4v-3.2Z" fill="currentColor"/>
+                <circle cx="9.2" cy="12" r="1.15" fill="#0b0d15"/>
+                <circle cx="12.7" cy="12" r="1.15" fill="#0b0d15"/>
+                <circle cx="16.2" cy="12" r="1.15" fill="#0b0d15"/>
+              </svg>
+            </span>
+            <span class="brand-word">Pulse</span>
+          </a>
+          <button id="sidebar-close" class="icon-button mobile-only" type="button" aria-label="Close channels">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+
+        <div class="sidebar-heading"><span>Channels</span><span class="sidebar-count" id="room-count">0</span></div>
+        <nav id="room-list" class="room-list" aria-label="Channels"></nav>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="me-card">
+          <span id="me-avatar" class="avatar avatar-md tone-violet">?</span>
+          <span class="me-copy">
+            <strong id="me-name">You</strong>
+            <span id="me-username">@you</span>
+          </span>
+          <button id="logout-button" class="icon-button logout-button" type="button" title="Sign out" aria-label="Sign out">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 4h3a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-3M10 8l-4 4 4 4M6 12h9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <main class="chat">
+      <header class="chat-header">
+        <button id="menu-button" class="icon-button mobile-only" type="button" aria-label="Open channels">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+
+        <div class="chat-title">
+          <h2><span class="hash">#</span><span id="room-name">general</span></h2>
+          <p id="room-description">Loading the room…</p>
+        </div>
+
+        <div class="chat-status">
+          <span id="connection-pill" class="connection-pill" data-state="connecting"><i></i><span id="connection-label">Connecting</span></span>
+          <div class="avatar-stack" id="avatar-stack" aria-hidden="true"></div>
+          <button id="members-button" class="icon-button members-toggle" type="button" aria-label="Show online members">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M16 19v-1.5a3.5 3.5 0 0 0-3.5-3.5h-5A3.5 3.5 0 0 0 4 17.5V19M10 10.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7ZM20 19v-1.5a3.5 3.5 0 0 0-2.6-3.4M15.5 3.6a3.5 3.5 0 0 1 0 6.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div id="messages" class="messages" role="log" aria-live="polite" aria-label="Messages"></div>
+
+      <div class="composer-wrap">
+        <div id="typing-bar" class="typing-bar" aria-live="polite"></div>
+        <form id="composer" class="composer">
+          <textarea id="message-input" rows="1" maxlength="2000" placeholder="Message #general" aria-label="Message"></textarea>
+          <div class="composer-actions">
+            <button id="emoji-button" class="icon-button" type="button" aria-label="Add emoji" aria-expanded="false">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M8.5 14.2a4 4 0 0 0 7 0M9 9.5h.01M15 9.5h.01" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+            </button>
+            <button id="send-button" class="send-button" type="submit" aria-label="Send message">
+              <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4.5 11.2 19 4.8c.8-.4 1.6.5 1.3 1.3l-5.7 14c-.3.8-1.4.9-1.8.1l-2.5-5.3-5.4-2.1c-.8-.3-.7-1.4.1-1.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m10.3 14.9 3.9-3.8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            </button>
+          </div>
+          <div id="emoji-picker" class="emoji-picker" hidden role="dialog" aria-label="Emoji picker"></div>
+        </form>
+        <p class="composer-hint"><kbd>Enter</kbd> to send <span>·</span> <kbd>Shift</kbd> + <kbd>Enter</kbd> for a new line</p>
+      </div>
+    </main>
+
+    <aside id="members-panel" class="members-panel">
+      <div class="members-head">
+        <h3>Online <span id="online-count" class="online-count">0</span></h3>
+        <button id="members-close" class="icon-button mobile-only" type="button" aria-label="Close online members">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+      <ul id="member-list" class="member-list"></ul>
+      <div class="members-note">
+        <span class="note-icon">✦</span>
+        <strong>Quietly powerful</strong>
+        <p>History is stored in SQLite and new messages arrive instantly over a WebSocket.</p>
+      </div>
+    </aside>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
